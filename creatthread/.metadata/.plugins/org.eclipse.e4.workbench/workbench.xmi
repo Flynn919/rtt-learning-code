@@ -281,7 +281,7 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_D54C8i2FEfG6BJDyvZqrOQ" elementId="org.eclipse.ui.workbench.file">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_D54DBy2FEfG6BJDyvZqrOQ" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.png" tooltip="&#x6253;&#x5370;" enabled="false" command="_Dt43ES2FEfG6BJDyvZqrOQ"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_a9UzAi3eEfGg-q-XhcTDew" elementId="print" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/print_edit.png" tooltip="&#x6253;&#x5370;" command="_Dt43ES2FEfG6BJDyvZqrOQ"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_D54C8y2FEfG6BJDyvZqrOQ" elementId="group.edit" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -321,7 +321,7 @@
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_D54C-i2FEfG6BJDyvZqrOQ" elementId="org.eclipse.ui.workbench.navigate">
         <tags>Draggable</tags>
-        <children xsi:type="menu:HandledToolItem" xmi:id="_D54DFi2FEfG6BJDyvZqrOQ" elementId="org.eclipse.ui.window.pinEditor" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.png" tooltip="&#x9501;&#x5b9a;&#x7f16;&#x8f91;&#x5668;" type="Check" command="_Dt42oS2FEfG6BJDyvZqrOQ"/>
+        <children xsi:type="menu:HandledToolItem" xmi:id="_a9UzES3eEfGg-q-XhcTDew" elementId="org.eclipse.ui.window.pinEditor" visible="false" iconURI="platform:/plugin/org.eclipse.ui/icons/full/etool16/pin_editor.png" tooltip="&#x9501;&#x5b9a;&#x7f16;&#x8f91;&#x5668;" type="Check" command="_Dt42oS2FEfG6BJDyvZqrOQ"/>
       </children>
       <children xsi:type="menu:ToolBar" xmi:id="_D54C-y2FEfG6BJDyvZqrOQ" elementId="group.editor" toBeRendered="false">
         <tags>toolbarSeparator</tags>
@@ -448,13 +448,7 @@
     <bindings xmi:id="_DuKiRi2FEfG6BJDyvZqrOQ" keySequence="ALT+F7" command="_Dt41xi2FEfG6BJDyvZqrOQ"/>
     <bindings xmi:id="_DuKiTi2FEfG6BJDyvZqrOQ" keySequence="SHIFT+F9" command="_Dt43Ei2FEfG6BJDyvZqrOQ"/>
     <bindings xmi:id="_DuKiVC2FEfG6BJDyvZqrOQ" keySequence="SHIFT+F5" command="_Dt43ki2FEfG6BJDyvZqrOQ"/>
-    <bindings xmi:id="_DuKiWy2FEfG6BJDyvZqrOQ" keySequence="F9" command="_Dt43Mi2FEfG6BJDyvZqrOQ">
-      <tags>deleted</tags>
-    </bindings>
     <bindings xmi:id="_DuKiXi2FEfG6BJDyvZqrOQ" keySequence="ALT+ARROW_LEFT" command="_Dt41-C2FEfG6BJDyvZqrOQ"/>
-    <bindings xmi:id="_DuKiXy2FEfG6BJDyvZqrOQ" keySequence="F11" command="_Dt43dS2FEfG6BJDyvZqrOQ">
-      <tags>deleted</tags>
-    </bindings>
     <bindings xmi:id="_DuKiYi2FEfG6BJDyvZqrOQ" keySequence="ALT+ARROW_RIGHT" command="_Dt43Gi2FEfG6BJDyvZqrOQ"/>
     <bindings xmi:id="_DuKiYy2FEfG6BJDyvZqrOQ" keySequence="F12" command="_Dt421y2FEfG6BJDyvZqrOQ"/>
     <bindings xmi:id="_DuKiZi2FEfG6BJDyvZqrOQ" keySequence="DEL" command="_Dt42Ki2FEfG6BJDyvZqrOQ"/>
@@ -470,9 +464,6 @@
     <bindings xmi:id="_DuMXcy2FEfG6BJDyvZqrOQ" keySequence="ALT+SHIFT+?" command="_Dt42wC2FEfG6BJDyvZqrOQ">
       <tags>locale:zh</tags>
     </bindings>
-    <bindings xmi:id="_DuMXdi2FEfG6BJDyvZqrOQ" keySequence="CTRL+B" command="_Dt410i2FEfG6BJDyvZqrOQ">
-      <tags>deleted</tags>
-    </bindings>
     <bindings xmi:id="_DuMXfS2FEfG6BJDyvZqrOQ" keySequence="ALT+CTRL+T" command="_Dt41kC2FEfG6BJDyvZqrOQ"/>
     <bindings xmi:id="_DuMXfy2FEfG6BJDyvZqrOQ" keySequence="CTRL+E" command="_Dt427i2FEfG6BJDyvZqrOQ"/>
     <bindings xmi:id="_DuMXgS2FEfG6BJDyvZqrOQ" keySequence="CTRL+F" command="_Dt42GS2FEfG6BJDyvZqrOQ"/>
@@ -482,9 +473,6 @@
     <bindings xmi:id="_DuM-gC2FEfG6BJDyvZqrOQ" keySequence="CTRL+SHIFT+S" command="_Dt42Dy2FEfG6BJDyvZqrOQ"/>
     <bindings xmi:id="_DuM-gS2FEfG6BJDyvZqrOQ" keySequence="CTRL+3" command="_Dt42oy2FEfG6BJDyvZqrOQ"/>
     <bindings xmi:id="_DuM-hi2FEfG6BJDyvZqrOQ" keySequence="CTRL+SHIFT+W" command="_Dt42_y2FEfG6BJDyvZqrOQ"/>
-    <bindings xmi:id="_DuNlkC2FEfG6BJDyvZqrOQ" keySequence="CTRL+SHIFT+B" command="_Dt42MC2FEfG6BJDyvZqrOQ">
-      <tags>deleted</tags>
-    </bindings>
     <bindings xmi:id="_DuNllS2FEfG6BJDyvZqrOQ" keySequence="CTRL+SHIFT+E" command="_Dt42UC2FEfG6BJDyvZqrOQ"/>
     <bindings xmi:id="_DuNlmy2FEfG6BJDyvZqrOQ" keySequence="ALT+SHIFT+W" command="_Dt43mC2FEfG6BJDyvZqrOQ"/>
     <bindings xmi:id="_DuNlqC2FEfG6BJDyvZqrOQ" keySequence="ALT+CR" command="_Dt42ty2FEfG6BJDyvZqrOQ"/>
@@ -617,16 +605,7 @@
     <bindings xmi:id="_DuNlmi2FEfG6BJDyvZqrOQ" keySequence="CTRL+SHIFT+G" command="_Dt43Ki2FEfG6BJDyvZqrOQ"/>
   </bindingTables>
   <bindingTables xmi:id="_DuKiQi2FEfG6BJDyvZqrOQ" elementId="org.eclipse.debug.ui.debugging" bindingContext="_DuAxPy2FEfG6BJDyvZqrOQ">
-    <bindings xmi:id="_DuKiQy2FEfG6BJDyvZqrOQ" keySequence="F5" command="_Dt415y2FEfG6BJDyvZqrOQ">
-      <tags>deleted</tags>
-    </bindings>
-    <bindings xmi:id="_DuKiRS2FEfG6BJDyvZqrOQ" keySequence="F6" command="_Dt43aC2FEfG6BJDyvZqrOQ">
-      <tags>deleted</tags>
-    </bindings>
     <bindings xmi:id="_DuKiVy2FEfG6BJDyvZqrOQ" keySequence="F7" command="_Dt43ny2FEfG6BJDyvZqrOQ"/>
-    <bindings xmi:id="_DuKiWC2FEfG6BJDyvZqrOQ" keySequence="F8" command="_Dt415S2FEfG6BJDyvZqrOQ">
-      <tags>deleted</tags>
-    </bindings>
     <bindings xmi:id="_DuOMlC2FEfG6BJDyvZqrOQ" keySequence="CTRL+R" command="_Dt41ny2FEfG6BJDyvZqrOQ"/>
     <bindings xmi:id="_DuOMri2FEfG6BJDyvZqrOQ" keySequence="CTRL+F2" command="_Dt423C2FEfG6BJDyvZqrOQ"/>
     <bindings xmi:id="_EDPaUi2FEfG6BJDyvZqrOQ" keySequence="F10" command="_Dt43aC2FEfG6BJDyvZqrOQ">
@@ -1825,7 +1804,7 @@
   <addons xmi:id="_Dtl6hC2FEfG6BJDyvZqrOQ" elementId="MinMax Addon" contributorURI="platform:/plugin/org.eclipse.ui.workbench" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.minmax.MinMaxAddon"/>
   <addons xmi:id="_Dtl6hS2FEfG6BJDyvZqrOQ" elementId="org.eclipse.ui.workbench.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.workbench" contributionURI="bundleclass://org.eclipse.e4.ui.workbench/org.eclipse.e4.ui.internal.workbench.addons.HandlerProcessingAddon"/>
   <addons xmi:id="_DtvEYC2FEfG6BJDyvZqrOQ" elementId="SplitterAddon" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.splitteraddon.SplitterAddon"/>
-  <addons xmi:id="_IYS0IKimEeS11vbz3f9ezw" elementId="org.eclipse.ui.ide.addon.0" contributorURI="platform:/plugin/org.eclipse.ui.ide" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
+  <addons xmi:id="_avfLUS3eEfGg-q-XhcTDew" elementId="org.eclipse.ui.ide.addon.0" contributionURI="bundleclass://org.eclipse.ui.ide/org.eclipse.ui.internal.ide.addons.SaveAllDirtyPartsAddon"/>
   <addons xmi:id="_dz0JgGOlEeSMMaPQU2nlzw" elementId="org.eclipse.ui.ide.application.addon.0" contributorURI="platform:/plugin/org.rt-thread.studio.application" contributionURI="bundleclass://org.rt-thread.studio.application/org.rtthread.studio.application.addons.ModelCleanupAddon"/>
   <categories xmi:id="_Dt41YC2FEfG6BJDyvZqrOQ" elementId="org.eclipse.team.ui.category.team" name="&#x5c0f;&#x7ec4;" description="&#x4e0e;&#x5c0f;&#x7ec4;&#x4e00;&#x8d77;&#x5de5;&#x4f5c;&#x65f6;&#x5e94;&#x7528;&#x7684;&#x64cd;&#x4f5c;"/>
   <categories xmi:id="_Dt41YS2FEfG6BJDyvZqrOQ" elementId="org.eclipse.ui.category.views" name="&#x89c6;&#x56fe;" description="&#x6253;&#x5f00;&#x89c6;&#x56fe;&#x7684;&#x547d;&#x4ee4;"/>
